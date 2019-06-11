@@ -30,7 +30,9 @@ Saturate is a free instruction modifier if used on output.
 It's one way to do more math using less resources.
 
 Another is the dot product, which can be used to multiply vectors (float2,3 and 4) together and sum the result in a single cycle.
+
 dot(float4(a,b,c,d),float4(a,b,c,d)) == a*a + b*b + c*c + d*d //ASM for this is DP4
+
 If followed by an addition the dot product of two float2s or two float3s will turn into DP2_ADD and DP3_ADD both of which are single cycle instructions as well, and it can also be used to sum up by multiplying with 1.
 dot(float4(a,b,c,d),float4(1.,1.,1.,1.))
 
