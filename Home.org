@@ -2,4 +2,4 @@ Welcome to the reshade-shaders wiki!
 
 ** Content
 
-[[../Shader-Tips-Tricks-and-Optimizations][Shader Tips Tricks and Optimizations]]
+[[Shader-Tips-Tricks-and-Optimizations][Shader Tips Tricks and Optimizations]]
