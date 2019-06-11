@@ -25,9 +25,9 @@ x = x*x*(3.0 - 2.0*x); //faster smoothstep alternative (only works in the 0 to 1
 
 ### Identities
 
-pow((a+b),2) == (a+b) * (a+b) == a*a + 2*a*b + b*b == a*a + a*b + a*b + b*b == dot(float4(a,a,a,b),float4(a,b,b,b))
+pow((a+b),2.) == (a+b) * (a+b) == a*a + 2.*a*b + b*b == a*a + a*b + a*b + b*b == dot(float4(a,a,a,b),float4(a,b,b,b))
 
-pow((a-b),2) == (a-b) * (a-b) == a*a – 2*a*b + b*b == a*a - a*b - a*b + b*b == dot(float4(a,-a,-a,b),float4(a,b,b,b))
+pow((a-b),2.) == (a-b) * (a-b) == a*a – 2.*a*b + b*b == a*a - a*b - a*b + b*b == dot(float4(a,-a,-a,b),float4(a,b,b,b))
 
 pow(x,1.5) == x = x * x * rsqrt(x)
 
