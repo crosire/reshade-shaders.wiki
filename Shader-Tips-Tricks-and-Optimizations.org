@@ -20,7 +20,7 @@ lerp(a, b, c) == (b-a) * c + a
 
 distance(a, b) == length(b-a) //length is another macro
 
-length(a) = sqrt(dot(a,a)); //see sqrt above
+length(a) = sqrt(dot(a,a)) //see sqrt above
 
 *** Tips
 Negation (-) and abs are instruction modifiers and free if used on input.
