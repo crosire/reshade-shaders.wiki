@@ -1,6 +1,6 @@
 Note: A lot of this is taken from [The Minecraft Shaders wiki](https://shaders.fandom.com/wiki/Shader_Optimization)
 
-### Implementation of Built-in Functions
+*** Implementation of Built-in Functions
 
 a / b == a * rcp(b)
 
@@ -16,14 +16,14 @@ normalize(a) == a * rsqrt(dot(a,a))
 
 lerp(a, b, c) == (b-a) * c + a 
 
-### Tricks
+*** Tricks
 if (abs(a) == -abs(b)) //Single instruction compare. True if both values are 0
 
 x = smoothstep(0.0,1.0,x); //smoothstep
 x = x*x*(3.0 - 2.0*x); //faster smoothstep alternative (only works in the 0 to 1 range though)
 
 
-### Identities
+*** Identities
 
 pow((a+b),2.) == (a+b) * (a+b) == a*a + 2.*a*b + b*b == a*a + a*b + a*b + b*b == dot(float4(a,a,a,b),float4(a,b,b,b))
 
