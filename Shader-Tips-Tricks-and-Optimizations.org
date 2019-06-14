@@ -70,5 +70,6 @@ log(sqrt(a)) == log(a) * 0.5
 
 cross(a, cross(b, c)) = b * dot(a,c) - c * dot(a,b) 
 
-***References
+*** References
+
 [[http://renderingpipeline.com/graphics-literature/low-level-gpu-documentation/][Low-Level GPU Documentation]]
