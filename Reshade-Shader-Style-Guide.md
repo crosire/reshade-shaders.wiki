@@ -2,7 +2,7 @@
 
 * Write in English.
 
-* Optimize for readability, this isn't code-golfing.
+* Optimize for readability - this isn't code-golfing.
 
 * [Use tabs for indentation, spaces for alignment.](https://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces)
 
@@ -20,6 +20,7 @@
 * No spaces after `!`.
 
 ``` c
+// Good :
 if (!le_tired)
   fire(ze_missiles);
 ```
