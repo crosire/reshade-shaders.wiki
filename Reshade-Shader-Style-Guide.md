@@ -6,6 +6,8 @@
 
 * [Use tabs for indentation, spaces for alignment.](https://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces)
 
+* Use [Allman style indentation](http://www.terminally-incoherent.com/blog/2009/04/10/the-only-correct-indent-style/).
+
 * Keep each line of code to a readable length.
 
 * Do not leave trailing whitespace.
