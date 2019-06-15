@@ -27,7 +27,7 @@
    This makes optimization easier as math done on constants can be precalculated by the compiler.  
    Uniforms can be used for branching and UI uniforms will also be turned into constants when Performance mode is enabled.  
    Once variables are mixed in however all following calculations have to be done by the shader units.  
-   Distinguishing constants, uniforms and variables in this manner thus better allows you to group math done on each to avoid them mixing so precalculation can no longer be used. 
+   Distinguishing constants, uniforms and variables in this manner thus allows you to better group math done on each to avoid them mixing so precalculation can no longer be used. 
 
     Do not however change the names of already established settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
 
