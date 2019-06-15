@@ -31,6 +31,8 @@
 
     Do not however change the names of already established settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
 
+* Comment your code
+
 * Use spaces around operators, after commas, colons and semicolons, around `{`
   and before `}`.
 
