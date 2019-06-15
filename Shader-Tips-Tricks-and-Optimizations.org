@@ -23,7 +23,8 @@ distance(a, b) == length(b-a) //length is another macro
 length(a) = sqrt(dot(a,a)) //see sqrt above
 
 *** Tips
-Negation (-) and abs are instruction modifiers and free if used on input.  
+Negation (-) and abs are instruction modifiers and free if used on input.
+
 Saturate is a free instruction modifier if used on output.
 
 (a * b + c) is called MAD form and results in a single MAD instruction (MAD == Multiply And Add).
@@ -54,7 +55,7 @@ a*a – b*b == (a+b) * (a–b)
 
 pow(x,1.5) == (x * x) * rsqrt(x) //because rsqrt(x) == pow(x,-0.5). sqrt(x) == pow(x,0.5) but using that wouldn't be faster.
 
-exp(a+b) == exp(a) * exp(b)
+exp(a) * exp(b) == exp(a+b)
 
 pow(pow(a,b),c) == pow(a, b*c)
 
