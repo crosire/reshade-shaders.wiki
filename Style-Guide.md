@@ -12,7 +12,7 @@
    Once variables are mixed in however all following calculations have to be done by the shader units.  
    Distinguishing constants, uniforms and variables in this manner thus better allows you to group math done on each to avoid them mixing so precalculation can no longer be used. 
 
-    Do not however change the names of settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
+    Do not however change the names of already established settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
 
 * Keep each line of code to a readable length.
 
