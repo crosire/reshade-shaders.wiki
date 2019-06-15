@@ -85,3 +85,10 @@
     something_else;
   }
   ```
+
+* Ternary operator conditionals may be one liners, but if you wish you can multi-line them with indentation like so:
+    ```c 
+    clipped_colors = any(color > saturate(color)) // any colors whiter than white?
+      ? float3(1.0, 0.0, 0.0)                     // display red
+      : color;
+    ```
