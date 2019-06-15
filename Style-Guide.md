@@ -20,7 +20,7 @@
 
     //Good
     color = float3(1.0, 1.0, 1.0); // color contains a color - descriptive and short
-    c = float3(0.0, 0.0, 1.0); // might just be descriptive enough if used in a obvious way
+    c = float3(0.0, 0.0, 1.0); // might be descriptive enough if used in a obvious way
     ```
 
 * Use CAPITAL names for constants, PascalCase for uniforms and lowercase for variables.  
