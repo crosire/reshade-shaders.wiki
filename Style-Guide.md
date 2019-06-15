@@ -31,7 +31,9 @@
 
     Do not however change the names of already established settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
 
-* Comment your code. Not just for others but yourself too - It can help you get back to work on a shader you haven't worked on for a long time and forgot how it worked.
+* Use swizzles that relate to the content of the variable. `.rgba` for colors, `.xyzw` for coordinates and other things not color-related.
+
+* Comment your code. Not just for others but yourself too - It can help you get back to work on a shader you haven't worked on for a long time and have trouble remembering how works.
 
 * Use spaces around operators, after commas, colons and semicolons, around `{`
   and before `}`.
