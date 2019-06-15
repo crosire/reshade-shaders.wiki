@@ -40,6 +40,8 @@
 * Use spaces around operators, after commas, colons and semicolons, around `{`
   and before `}`.
 
+* Use spaces after flow control keywords like `do`, `for`, `if`, `switch` and `while`
+
 * No spaces after `(`, `[` or before `]`, `)`.
 
 * No spaces after `!`.
