@@ -4,7 +4,13 @@
 
 * [Use tabs for indentation, spaces for alignment.](https://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces)
 
-* Use [Allman style indentation](http://www.terminally-incoherent.com/blog/2009/04/10/the-only-correct-indent-style/).
+* Use [Allman style indentation](http://www.terminally-incoherent.com/blog/2009/04/10/the-only-correct-indent-style/)
+
+* Keep each line of code to a readable length.
+
+* Do not leave trailing whitespace.
+
+* Use descriptive but short names for variables. Descriptive enough to not leave anyone guessing what it contains, and short enough to be quick to type and so it doesn't bloat the length of a line.
 
 * Use CAPITAL names for constants, PascalCase for uniforms and lowercase for variables.  
    This makes optimization easier as math done on constants can be precalculated by the compiler.  
@@ -13,10 +19,6 @@
    Distinguishing constants, uniforms and variables in this manner thus better allows you to group math done on each to avoid them mixing so precalculation can no longer be used. 
 
     Do not however change the names of already established settings if at all possible, as past presets for SweetFX and Reshade rely on using the same setting names to maintain compatibility.
-
-* Keep each line of code to a readable length.
-
-* Do not leave trailing whitespace.
 
 * Use spaces around operators, after commas, colons and semicolons, around `{`
   and before `}`.
