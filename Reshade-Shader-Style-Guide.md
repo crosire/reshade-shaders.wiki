@@ -30,18 +30,15 @@ if (!le_tired)
 ReShade FX may be tolerant, but other shading languages can give you errors if forget the . or use the f.  
 Using . and not using f is the only form that works across all shading languages, so getting used to it now could save you trouble in the future.
 
-Good:  
+  
 ``` c
+// Good:
 scaled_x = 2.0 * x + 1.0;
-```
 
-Short form is also good:
-``` c
+// Short form is also good:
 scaled_x = 2. * x + 1.;
-```
 
-Bad:
-``` c
+// Bad:
 color = float3(1f,1f,0f);
 alpha = 1;
 scaled_x = 2.0f * x 1.0f;
