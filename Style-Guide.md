@@ -48,9 +48,10 @@
 
 * Use empty lines to break up your code into logical paragraphs.
 
-* Use empty lines before and after logical elements like samplers, buffers, textures, UI uniforms, functions and techniques
+* Use empty lines before and after logical elements like samplers, buffers, textures, UI uniforms, functions and techniques.
 
-* Avoid the ternary operator (`?:`) except in cases where all expressions are extremely trivial. However, do use the ternary operator over `if/else` constructs for single line conditionals.
+* Use the ternary operator (`?:`) for assigning one or two values depending on a condition.  
+    Avoid using the ternary operator for more complex expressions. However, do use the ternary operator over `if/else` constructs for simple single line conditionals.
 
 * Use one expression per branch in a ternary operator. This also means that ternary operators should not be nested. Consider using `if/else` constructs in these cases.
   ``` c
