@@ -6,6 +6,11 @@
 
 * Use [Allman style indentation](http://www.terminally-incoherent.com/blog/2009/04/10/the-only-correct-indent-style/).
 
+* Use CAPITAL names for constants, PascalCase for uniforms and lowercase for variables.
+   This makes optimization easier as math done on constants can be precalculated by the compiler.
+   Uniforms can be used for branching and UI uniforms will also be turned into constants when Performance mode is enabled.
+
+
 * Keep each line of code to a readable length.
 
 * Do not leave trailing whitespace.
