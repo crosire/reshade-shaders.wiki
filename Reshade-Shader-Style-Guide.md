@@ -19,7 +19,7 @@
 
 ``` c
 if (!le_tired)
-  fire_ze_missiles();
+  fire(ze_missiles);
 ```
 
 * Floats should contain a . and should not in with f
