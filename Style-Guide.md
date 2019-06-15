@@ -2,7 +2,8 @@
 
 * Optimize for readability, not size - this isn't code-golfing.
 
-* [Use tabs for indentation, spaces for alignment.](https://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces)
+* [Use tabs for indentation, spaces for alignment.](https://dmitryfrank.com/articles/indent_with_tabs_align_with_spaces)  
+    If you prefer indents to be smaller or larger look instead for a setting in your editor that will alter their display. Most editors use a tab size that is equivalent to 4 spaces. 
 
 * Use [Allman style indentation](http://www.terminally-incoherent.com/blog/2009/04/10/the-only-correct-indent-style/)  
    Allman style is both the most popular worldwide but also among the Reshade shader developers who have submitted their shaders. However if you wish to work on a shader maintained by another developer who clearly prefers a different style, try to leave their style intact as you otherwise might risk angering them. Indentation style is very personal to some developers.
