@@ -10,7 +10,18 @@
 
 * Do not leave trailing whitespace.
 
-* Use descriptive but short names for variables. Descriptive enough to not leave anyone guessing what it contains, and short enough to be quick to type and so it doesn't bloat the length of a line.
+* Use descriptive but short names for variables. Descriptive enough to not leave anyone guessing what it contains, and short enough to be quick to type and so it doesn't bloat the length of a line.  
+    Short single character names can be descriptive enough if they are used for the same common and obvious thing throughout the code and their letter hints at what they contain. `c` could be used for color, `i` and `j` are often used as index counters in loops.
+
+    ``` c
+    // Bad
+    my_var = 2.0; // not descriptive enough
+    effect_name_sub_category_alpha_color_variable = 0.5; // too long
+
+    //Good
+    color = float3(1.0, 1.0, 1.0); // color contains a color - descriptive and short
+    c = float3(0.0, 0.0, 1.0); // might just be descriptive enough if used in a obvious way
+    ```
 
 * Use CAPITAL names for constants, PascalCase for uniforms and lowercase for variables.  
    This makes optimization easier as math done on constants can be precalculated by the compiler.  
