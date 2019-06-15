@@ -29,7 +29,7 @@
   ```
 
 * Floats should contain a `.` and should not end in `f`.\
-  ReShade FX is tolerant, but other shading languages can give you errors if you forget the dot or use end in `f`.  
+  ReShade FX is tolerant, but other shading languages can give you errors if you forget the dot or end the float with an `f`.  
   Getting used to this form now could save you trouble in the future.
   ``` c
   // Bad
