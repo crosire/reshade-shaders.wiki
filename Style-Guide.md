@@ -69,6 +69,19 @@
 
 * Use empty lines before and after logical elements like samplers, buffers, textures, UI uniforms, functions and techniques.
 
+* You can give the code the equivalent of headlines to signify new "Chapters" and subheaders by using comments and a little bit of ascii-art like so : 
+    ```c
+    /*-------------------.
+    | :: Header Title :: |
+    '-------------------*/
+
+    // :: Smaller Header :: //
+
+     /*-----------------(
+    ( :: Fancy Header :: )
+     )-----------------*/ 
+    ```
+
 * Use the ternary operator (`?:`) for assigning one or two values depending on a condition.  
     Avoid using the ternary operator for more complex expressions. However, do use the ternary operator over `if/else` constructs for simple single line conditionals.
 
