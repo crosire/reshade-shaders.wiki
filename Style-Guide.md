@@ -79,9 +79,6 @@
 
     // :: Smaller Header :: //
 
-     /*-----------------(
-    ( :: Fancy Header :: )
-     )-----------------*/ 
     ```
 
 * Use the ternary operator (`?:`) for assigning one or two values depending on a condition.  
