@@ -1,5 +1,3 @@
-# Reshade Shader Style Guide
-
 * Write in English.
 
 * Optimize for readability - this isn't code-golfing.
