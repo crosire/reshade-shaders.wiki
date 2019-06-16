@@ -51,6 +51,10 @@ pow((a+b),2.) == (a+b) * (a+b) == a*a + 2.*a*b + b*b == a*a + a*b + a*b + b*b ==
 
 pow((a-b),2.) == (a-b) * (a-b) == a*a – 2.*a*b + b*b == a*a - a*b - a*b + b*b == dot(float4(a,-a,-a,b),float4(a,b,b,b))
 
+pow(a, 3.) + pow(b, 3.) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b),float3(a, b, b)) * (a + b) 
+
+pow(a, 3.) - pow(b, 3.) == (a*a*a) - (b*b*b) == dot(float3(a, a, b),float3(a, b, b)) * (a - b) 
+
 a*a – b*b == (a+b) * (a–b)
 
 pow(x,1.5) == (x * x) * rsqrt(x) //because rsqrt(x) == pow(x,-0.5). sqrt(x) == pow(x,0.5) but using that wouldn't be faster.
