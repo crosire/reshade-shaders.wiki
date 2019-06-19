@@ -80,3 +80,5 @@ cross(a, cross(b, c)) = b * dot(a,c) - c * dot(a,b)
 *** References
 
 [[http://renderingpipeline.com/graphics-literature/low-level-gpu-documentation/][Low-Level GPU Documentation]]
+
+[[https://sites.google.com/site/tpiezas/Home/][More math identities than you could ever need]]
