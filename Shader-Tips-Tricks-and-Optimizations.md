@@ -1,4 +1,4 @@
-Note: A lot of this is taken from the [[https://shaders.fandom.com/wiki/Shader_Optimization][Minecraft Shaders wiki]]
+Note: A lot of this is taken from the [Minecraft Shaders wiki](https://shaders.fandom.com/wiki/Shader_Optimization)
 
 ### Implementation of Built-in Functions
 
