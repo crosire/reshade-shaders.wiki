@@ -15,7 +15,7 @@
 * Use descriptive but short names for variables. Descriptive enough to not leave anyone guessing what it contains, and short enough to be quick to type and so it doesn't bloat the length of a line.  
     Short single character names can be descriptive enough if they are used for the same common and obvious thing throughout the code and their letter hints at what they contain. `c` could be used for color, `i` and `j` are often used as index counters in loops.
 
-    ``` c
+    ``` hlsl
     // Bad
     my_var = 2.0; // not descriptive enough
     effect_name_sub_category_alpha_color_variable = 0.5; // too long
@@ -45,7 +45,7 @@
 * No spaces after `(`, `[` or before `]`, `)`.
 
 * No spaces after `!`.
-  ``` c
+  ``` hlsl
   // Good
   if (!le_tired)
     fire(ze_missiles);
@@ -54,7 +54,7 @@
 * Floats should contain a `.` and should not end in `f`.\
   ReShade FX is tolerant, but other shading languages can give you errors if you forget the dot or end the float with an `f`.  
   Getting used to this form now could save you trouble in the future.
-  ``` c
+  ``` hlsl
   // Bad
   color = float3(1f, 1f, 0f);
   alpha = 1;
