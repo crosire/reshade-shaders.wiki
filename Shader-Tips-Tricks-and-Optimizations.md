@@ -11,7 +11,7 @@ sqrt(a) == a * rsqrt(a)
 
 pow(a, b) == exp2(log2(a) * b)
 
-exp(a) == exp2(a * constant)
+exp(a) == exp2(a * constant) // constant == log2(M_E)
 
 normalize(a) == a * rsqrt(dot(a, a))
 
