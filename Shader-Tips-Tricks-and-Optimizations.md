@@ -5,7 +5,7 @@ Note: A lot of this is taken from the [Minecraft Shaders wiki](https://shaders.f
 ```hlsl
 a / b == a * rcp(b)
 
-1./a == rcp(a)
+1.0/a == rcp(a)
 
 sqrt(a) == a * rsqrt(a)
 
@@ -34,62 +34,62 @@ Saturate is a free instruction modifier if used on output.
 `(a * b + c)` is called MAD form and results in a single MAD instruction (MAD == Multiply And Add).
 It's one way to do more math using less resources.
 
-Another is the dot product, which can be used to multiply vectors (float2,3 and 4) together and sum the result in a single cycle.
+Another is the dot product, which can be used to multiply vectors (float2, 3, and 4) together and sum the result in a single cycle.
 
 ```hlsl
-dot(float4(a, b, c, d),float4(a, b, c, d)) == a*a + b*b + c*c + d*d //ASM for this is DP4
+dot(float4(a, b, c, d), float4(a, b, c, d)) == a*a + b*b + c*c + d*d // ASM for this is DP4
 ```
 
 If followed by an addition the dot product of two float2s or two float3s will turn into DP2_ADD and DP3_ADD both of which are single cycle instructions as well, and it can also be used to sum up by multiplying with 1.
 
 ```hlsl
-dot(float4(a, b, c, d),float4(1., 1., 1., 1.))
+dot(float4(a, b, c, d), float4(1.0, 1.0, 1.0, 1.0))
 ```
 
 ### Tricks
 ```hlsl
-if (abs(a) == -abs(b)) //Are both values 0? Single instruction compare because abs and negation are free here.
+if (abs(a) == -abs(b)) // Are both values 0? Single instruction compare because abs and negation are free here.
 
-x = x * x * (3.0 - 2.0*x) //faster smoothstep(0.0, 1.0, x) alternative (only works in the 0 to 1 range though)
+x = x * x * (3.0 - 2.0 * x) // faster smoothstep(0.0, 1.0, x) alternative (only works in the 0 to 1 range though)
 ```
 
 ### Identities
 
 ```hlsl
-pow((a+b),2.) == (a+b) * (a+b) == a*a + 2.*a*b + b*b ==
-    a*a + a*b + a*b + b*b == dot(float4(a,a,a,b), float4(a,b,b,b))
+pow(a+b, 2.0) == (a+b) * (a+b) == a*a + 2.0*a*b + b*b ==
+    a*a + a*b + a*b + b*b == dot(float4(a, a, a, b), float4(a, b, b, b))
 
-pow((a-b),2.) == (a-b) * (a-b) == a*a – 2.*a*b + b*b ==
-    a*a - a*b - a*b + b*b == dot(float4(a,-a,-a,b), float4(a,b,b,b))
+pow(a-b, 2.0) == (a-b) * (a-b) == a*a – 2.0*a*b + b*b ==
+    a*a - a*b - a*b + b*b == dot(float4(a,-a,-a, b), float4(a, b, b, b))
 
-pow(a, 3.) + pow(b, 3.) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b), float3(a, b, b)) * (a + b) 
+pow(a, 3.0) + pow(b, 3.0) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b), float3(a, b, b)) * (a + b) 
 
-pow(a, 3.) - pow(b, 3.) == (a*a*a) - (b*b*b) == dot(float3(a, a, b), float3(a, b, b)) * (a - b) 
+pow(a, 3.0) - pow(b, 3.0) == (a*a*a) - (b*b*b) == dot(float3(a, a, b), float3(a, b, b)) * (a - b) 
 
-(a+b) * (a–b) == a*a – b*b = dot(float2(a, b),float2(a, b))
+(a+b) * (a–b) == a*a – b*b = dot(float2(a, b), float2(a, b))
 
-pow((a + b),2.) + pow((a - b),2.) == (a + b) * (a + b) + (a - b) * (a - b) ==
-    a * b * 4. == dot(float4(a, a, a, a), float4(b, b, b, b)) 
+pow(a+b, 2.0) + pow(a - b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
+    a*b * 4.0 == dot(float4(a, a, a, a), float4(b, b, b, b)) 
 
-pow(x,1.5) == (x * x) * rsqrt(x) //because rsqrt(x) == pow(x,-0.5).
+pow(x, 1.5) == (x * x) * rsqrt(x) // because rsqrt(x) == pow(x,-0.5).
 // BTW `sqrt(x) == pow(x,0.5)` but using a `sqrt` would be slower than using a `rsqrt`
 // this is because rsqrt is so commonly used it has its own instruction
 
-exp(a) * exp(b) == exp(a+b)
+exp(a) * exp(b) == exp(a + b)
 
-pow(pow(a,b),c) == pow(a, b*c)
+pow(pow(a, b), c) == pow(a, b * c)
 
-a / pow(b, c) == a * pow(b,-c)
+a / pow(b, c) == a * pow(b, -c)
 
 log(a) + log(b) == log(a*b)
 
 log(a/b) == log(a) - log(b)
 
-log(pow(a,b)) == b * log(a)
+log(pow(a, b)) == b * log(a)
 
 log(sqrt(a)) == log(a) * 0.5
 
-cross(a, cross(b, c)) = b * dot(a,c) - c * dot(a,b) 
+cross(a, cross(b, c)) = b * dot(a, c) - c * dot(a, b) 
 ```
 
 ### References
