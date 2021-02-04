@@ -21,9 +21,9 @@ lerp(a, b, c) == (b-a) * c + a
 ### Intrinsic macros
 
 ```hlsl
-distance(a, b) == length(b-a) //length is another macro
+distance(a, b) == length(b-a) // length is another macro
 
-length(a) = sqrt(dot(a, a)) //see sqrt above
+length(a) = sqrt(dot(a, a)) // see sqrt above
 ```
 
 ### Tips
@@ -51,6 +51,8 @@ dot(float4(a, b, c, d), float4(1.0, 1.0, 1.0, 1.0))
 if (abs(a) == -abs(b)) // Are both values 0? Single instruction compare because abs and negation are free here.
 
 x = x * x * (3.0 - 2.0 * x) // faster smoothstep(0.0, 1.0, x) alternative (only works in the 0 to 1 range though)
+
+0.5 * (1.0 + x) = 0.5 + 0.5 * x // The first one may be converted to MUL-ADD. The second one explicitly expresses a MAD operation.
 ```
 
 ### Identities
@@ -97,3 +99,4 @@ cross(a, cross(b, c)) = b * dot(a, c) - c * dot(a, b)
 * [Low-Level GPU Documentation](http://renderingpipeline.com/graphics-literature/low-level-gpu-documentation/)
 * [More math identities than you could ever need](https://sites.google.com/site/tpiezas/Home/)
 * [Simplify your math with Wolfram Alpha](https://www.wolframalpha.com/)
+* [GLSL Optimizations](https://www.khronos.org/opengl/wiki/GLSL_Optimizations)
