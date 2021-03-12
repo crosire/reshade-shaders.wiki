@@ -46,6 +46,9 @@ If followed by an addition the dot product of two float2s or two float3s will tu
 dot(float4(a, b, c, d), float4(1.0, 1.0, 1.0, 1.0))
 ```
 
+Remember that subtraction can be done by adding a negative number and since negation is a free number this works fine with subtraction too.  
+Any time you need 4 or fewer pairs of multiply operations involving scalars and/or constants added and/or subtracted together a dot() will do.
+
 If the MAD form is not possible to use, you might still save an instruction when multiplying by using a common multiplier.  
 Multiply by `0.5`, `2.0` or `4.0` and the GPU driver will turn this into a free modifier for most scalar instructions.  
 Note that this is not done by the HLSL or GLSL compiler but done after by the driver and thus you cannot see this being done by examining the ASM output.  
