@@ -59,7 +59,7 @@ if (abs(a) == -abs(b)) // Are both values 0?
 //Single instruction compare because abs and negation are free here.
 
 x = x * x * (3.0 - 2.0 * x) // faster smoothstep(0.0, 1.0, x) alternative  
-//(only works in the 0 to 1 range though)
+//Only works in the 0 to 1 range though.
 ```
 
 ### Identities
