@@ -77,6 +77,9 @@ pow(a-b, 2.0) == (a-b) * (a-b) == a*a – 2.0*a*b + b*b ==
 pow(a+b, 2.0) + pow(a-b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
 2.0 * (a*a + b*b) == dot(float4(a, a, b, b), float4(a, a, b, b)) 
 
+pow(a+b, 2.0) - pow(a-b, 2.0) = (a+b) * (a+b) - (a-b) * (a-b) ==
+(a * b) * 4.0 == dot(float4(a, a, a, a), float4(b, b, b, b))
+
 (a+b) * (a–b) == a*a – b*b = dot(float2(a, -b), float2(a, b))
 
 pow(a, 3.0) + pow(b, 3.0) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b), float3(a, b, b)) * (a + b) 
