@@ -46,11 +46,11 @@ If followed by an addition the dot product of two float2s or two float3s will tu
 dot(float4(a, b, c, d), float4(1.0, 1.0, 1.0, 1.0))
 ```
 
-If the MAD form is not possible to use, you might still save an instruction when multiplying by using a common multiplier.
-Multiply by `0.5`, `2.0` or `4.0` and the GPU driver will turn this into a free modifier for most scalar instructions.
-Note that this is not done by the HLSL or GLSL compiler but done after by the driver and thus you cannot see this being done by examining the ASM output.
-You can even get creative and multiply by a common multiplier in one part and then later multiply by another common multiplier to get certain non-common multipliers for free.
-Say you need to multiply the end result by `0.25`. This might also be done by multiplying a partial result by 0.5 and at the end multiply by `0.5`.
+If the MAD form is not possible to use, you might still save an instruction when multiplying by using a common multiplier.  
+Multiply by `0.5`, `2.0` or `4.0` and the GPU driver will turn this into a free modifier for most scalar instructions.  
+Note that this is not done by the HLSL or GLSL compiler but done after by the driver and thus you cannot see this being done by examining the ASM output.  
+You can even get creative and multiply by a common multiplier in one part and then later multiply by another common multiplier to get certain non-common multipliers for free.  
+Say you need to multiply the end result by `0.25`. This might also be done by multiplying a partial result by 0.5 and at the end multiply by `0.5`.  
 Be aware however that because the compiler does not know about this optimization it might fight you and try to combine both the `0.5` multipliers into one `0.25` multiplier, thinking it's helping but it fact it is doing you a disservice.
 
 ### Tricks
