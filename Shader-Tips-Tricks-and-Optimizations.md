@@ -80,7 +80,7 @@ pow(a, 3.0) - pow(b, 3.0) == (a*a*a) - (b*b*b) == dot(float3(a, a, b), float3(a,
 
 (a+b) * (a–b) == a*a – b*b = dot(float2(a, b), float2(a, b))
 
-pow(a+b, 2.0) + pow(a - b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
+pow(a+b, 2.0) + pow(a-b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
 2.0 * (a*a + b*b) == dot(float4(a, a, b, b), float4(a, a, b, b)) 
 
 pow(x, 1.5) == (x * x) * rsqrt(x) // because rsqrt(x) == pow(x,-0.5).
