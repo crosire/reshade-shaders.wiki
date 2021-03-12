@@ -74,14 +74,14 @@ pow(a+b, 2.0) == (a+b) * (a+b) == a*a + 2.0*a*b + b*b ==
 pow(a-b, 2.0) == (a-b) * (a-b) == a*a – 2.0*a*b + b*b ==
     a*a - a*b - a*b + b*b == dot(float4(a,-a,-a, b), float4(a, b, b, b))
 
-pow(a, 3.0) + pow(b, 3.0) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b), float3(a, b, b)) * (a + b) 
-
-pow(a, 3.0) - pow(b, 3.0) == (a*a*a) - (b*b*b) == dot(float3(a, a, b), float3(a, b, b)) * (a - b) 
+pow(a+b, 2.0) + pow(a-b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
+2.0 * (a*a + b*b) == dot(float4(a, a, b, b), float4(a, a, b, b)) 
 
 (a+b) * (a–b) == a*a – b*b = dot(float2(a, -b), float2(a, b))
 
-pow(a+b, 2.0) + pow(a-b, 2.0) == (a+b) * (a+b) + (a-b) * (a-b) ==
-2.0 * (a*a + b*b) == dot(float4(a, a, b, b), float4(a, a, b, b)) 
+pow(a, 3.0) + pow(b, 3.0) == (a*a*a) + (b*b*b) == dot(float3(a, -a, b), float3(a, b, b)) * (a + b) 
+
+pow(a, 3.0) - pow(b, 3.0) == (a*a*a) - (b*b*b) == dot(float3(a, a, b), float3(a, b, b)) * (a - b) 
 
 pow(x, 1.5) == (x * x) * rsqrt(x) // because rsqrt(x) == pow(x,-0.5).
 // BTW `sqrt(x) == pow(x,0.5)` but using a `sqrt` would be slower than using a `rsqrt`
