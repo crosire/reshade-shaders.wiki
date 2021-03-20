@@ -107,7 +107,7 @@ log(pow(a, b)) == b * log(a)
 
 log(sqrt(a)) == log(a) * 0.5
 
-cross(a, cross(b, c)) = b * dot(a, c) - c * dot(a, b) 
+cross(a, cross(b, c)) == b * dot(a, c) - c * dot(a, b) 
 ```
 
 ### References
