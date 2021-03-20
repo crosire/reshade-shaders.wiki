@@ -61,6 +61,9 @@ Be aware however that because the compiler does not know about this optimization
 if (abs(a) == -abs(b)) // Are both values 0?  
 //Single instruction compare because abs and negation are free here.
 
+if (abs(a) != -abs(b)) // Is any value not 0?  
+//A faster any() if you just need to compare scalars and not vectors.
+
 x = x * x * (3.0 - 2.0 * x) // faster smoothstep(0.0, 1.0, x) alternative  
 //Only works in the 0 to 1 range though.
 ```
