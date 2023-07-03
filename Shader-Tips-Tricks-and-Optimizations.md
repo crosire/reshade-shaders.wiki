@@ -68,7 +68,7 @@ if (abs(a) != -abs(b)) // Is any value not 0?
 Inside the 0 to 1 range or not?
 ```hlsl
 float2 range = saturate(uv * uv - uv);
-bool is_inside = range.x == -range.y; //abs() is not needed because the MAD above ensures range is always positive or 0
+bool is_inside = range.x == -range.y; //abs is not needed because the MAD above ensures range is always positive or 0
 
 float2 range = saturate(uv * uv - uv);
 bool is_outside = range.x != -range.y; //and of course if we are not inside we are outside.
