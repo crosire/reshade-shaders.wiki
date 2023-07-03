@@ -57,13 +57,21 @@ Say you need to multiply the end result by `0.25`. This might also be done by mu
 Be aware however that because the compiler does not know about this optimization it might fight you and try to combine both the `0.5` multipliers into one `0.25` multiplier, thinking it's helping when in fact it is doing you a disservice.
 
 ### Tricks
+Check if two values are both 0 or not?
 ```hlsl
 if (abs(a) == -abs(b)) // Are both values 0?  
 //Single instruction compare because abs and negation are free here.
 
 if (abs(a) != -abs(b)) // Is any value not 0?  
-//A faster any() if you just need to compare scalars and not vectors.
-
+//A faster any() if you just need to compare two scalars and not vectors.
+```
+Inside the 0 to 1 range or not?
+```hlsl
+float2 range = saturate(uv * uv - uv);
+ bool is_inside = range.x == -range.y; //with != for outside
+```
+Faster smoothstep
+```hlsl
 x = x * x * (3.0 - 2.0 * x) // faster smoothstep(0.0, 1.0, x) alternative  
 //Only works in the 0 to 1 range though.
 ```
