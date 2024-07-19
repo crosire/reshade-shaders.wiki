@@ -1,2 +1,2 @@
 - [[Shader Template][Shader Template]]
-- [[Shader-Tips-Tricks-and-Optimizations][Shader Tips, Tricks and Optimizations]]
+- [[Shader-Tips,-Tricks-and-Optimizations][Shader Tips, Tricks and Optimizations]]
