@@ -1,9 +1,2 @@
-Welcome to the reshade-shaders wiki!
-
-** Content
-
-[[Style-Guide][Style-Guide]]  
-
-[[Shader-Tips-Tricks-and-Optimizations][Shader Tips Tricks and Optimizations]]
-
-[[Template-for-a-new-shader][Template for a new shader]]
+- [[Shader Template][Shader Template]]
+- [[Shader-Tips-Tricks-and-Optimizations][Shader Tips, Tricks and Optimizations]]
