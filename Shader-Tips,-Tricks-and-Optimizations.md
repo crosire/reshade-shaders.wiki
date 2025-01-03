@@ -126,7 +126,8 @@ cross(a, cross(b, c)) == b * dot(a, c) - c * dot(a, b)
 
 ### References
 
-* [Low-Level GPU Documentation](http://renderingpipeline.com/graphics-literature/low-level-gpu-documentation/)
+* [Low-Level GPU Documentation](https://web.archive.org/web/20230204091925/http://renderingpipeline.com/graphics-literature/low-level-gpu-documentation/) (dead link, but most PDFs can be obtained through web archive) 
 * [More math identities than you could ever need](https://sites.google.com/site/tpiezas/Home/)
+(also dead link)
 * [Simplify your math with Wolfram Alpha](https://www.wolframalpha.com/)
 * [GLSL Optimizations](https://www.khronos.org/opengl/wiki/GLSL_Optimizations)
